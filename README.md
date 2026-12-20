@@ -27,8 +27,14 @@
 ## Store Assets (`store-assets/`)
 - `app-icon-512x512.png` — Exact `512 × 512` PNG app icon
 - `feature-graphic-1024x500.png` — Exact `1024 × 500` PNG Google Play feature graphic
-- `screenshot-1-live-tracking.png` — Phone promotional card (Live Tracking & 13 Languages)
-- `screenshot-2-coach-alarms.png` — Phone promotional card (Coach Position & Wake-Up Alarms)
+- `screenshot-1-home-screen.png` — Smart Train Dashboard (Home Screen)
+- `screenshot-2-live-tracking.png` — Live Train Tracking Map
+- `screenshot-3-coach-alarms.png` — Coach Position & Wake-Up Alarms
+- `screenshot-4-boarding-date.png` — Change Boarding & Travel Date
+- `screenshot-5-my-trip-companion.png` — My Trip & Journey Companion
+- `screenshot-6-live-updates-pill.png` — Live Updates (Dynamic Island · Android 16 · Lock Screen)
+- `screenshot-7-offline-gps-speed.png` — Offline GPS Speedometer (Kalman accuracy, up to 1,200 km/h)
+- `screenshot-8-privacy-support.png` — Private, Safe & 13 Indian Languages
 
 ## Contact & Support
 For privacy requests, corrections, data deletion, or legal inquiries, please open an issue on this repository or contact the developer via the email listed on the Google Play Store listing.
