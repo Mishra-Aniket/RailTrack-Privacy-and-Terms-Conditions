@@ -4,8 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>RailTrack — App Overview, Privacy Policy &amp; Terms</title>
+  <link rel="icon" type="image/png" href="store-assets/app-icon-512x512.png" />
   <meta name="description" content="RailTrack v1.0.0 — Live train tracking, offline maps, coach position, GPS speedometer, 13 Indian languages, Dynamic Island & Android 16 Live Updates. Independent, privacy-first utility." />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=2" />
 </head>
 <body>
   <div class="wrap">
@@ -54,7 +55,7 @@
       </div>
       <div class="stat">
         <div class="num">0</div>
-        <div class="lbl">Ad trackers or mandatory sign-ups</div>
+        <div class="lbl">Ad trackers or sign-ups</div>
       </div>
     </section>
 
@@ -67,37 +68,37 @@
       <span>Tap any screenshot to view full size</span>
     </div>
     <section class="gallery" aria-label="RailTrack screenshots">
-      <figure class="shot" data-caption="1 · Smart Train Dashboard (Home Screen)">
+      <figure class="shot" role="button" tabindex="0" data-caption="1 · Smart Train Dashboard (Home Screen)">
         <img src="store-assets/screenshot-1-home-screen.png" alt="Smart Train Dashboard home screen" loading="lazy" />
         <figcaption><strong>Smart Home Dashboard</strong><span>Live status · Date filter · Quick tools</span></figcaption>
       </figure>
-      <figure class="shot" data-caption="2 · Live Train Tracking Map">
+      <figure class="shot" role="button" tabindex="0" data-caption="2 · Live Train Tracking Map">
         <img src="store-assets/screenshot-2-live-tracking.png" alt="Live Train Tracking map" loading="lazy" />
         <figcaption><strong>Live Tracking Map</strong><span>Offline tiles · Next stop &amp; ETA</span></figcaption>
       </figure>
-      <figure class="shot" data-caption="3 · Coach Position & Wake-Up Alarms">
+      <figure class="shot" role="button" tabindex="0" data-caption="3 · Coach Position & Wake-Up Alarms">
         <img src="store-assets/screenshot-3-coach-alarms.png" alt="Coach Position and wake-up alarms" loading="lazy" />
         <figcaption><strong>Coach Position &amp; Alarms</strong><span>Find your coach · Platform cues</span></figcaption>
       </figure>
-      <figure class="shot" data-caption="4 · Change Boarding & Travel Date">
+      <figure class="shot" role="button" tabindex="0" data-caption="4 · Change Boarding & Travel Date">
         <img src="store-assets/screenshot-4-boarding-date.png" alt="Boarding and travel date picker" loading="lazy" />
         <figcaption><strong>Boarding &amp; Date Picker</strong><span>Tap any station · Day-aware runs</span></figcaption>
       </figure>
-      <figure class="shot" data-caption="5 · My Trip & Journey Companion">
+      <figure class="shot" role="button" tabindex="0" data-caption="5 · My Trip & Journey Companion">
         <img src="store-assets/screenshot-5-my-trip-companion.png" alt="My Trip and Journey Companion" loading="lazy" />
-        <figcaption><strong>Journey Companion</strong><span>Station exits · Reminders · Offline pack</span></figcaption>
+        <figcaption><strong>Journey Companion</strong><span>Exits · Alarms · Offline pack</span></figcaption>
       </figure>
-      <figure class="shot" data-caption="6 · Live Updates (Dynamic Island · Android 16)">
+      <figure class="shot" role="button" tabindex="0" data-caption="6 · Live Updates (Dynamic Island · Android 16)">
         <img src="store-assets/screenshot-6-live-updates-pill.png" alt="Live Updates on lock screen and Dynamic Island" loading="lazy" />
-        <figcaption><strong>Live Updates &amp; Pill</strong><span>Dynamic Island · Watch · Pixel Live</span></figcaption>
+        <figcaption><strong>Live Updates &amp; Pill</strong><span>Dynamic Island · Watch · Pixel</span></figcaption>
       </figure>
-      <figure class="shot" data-caption="7 · Offline GPS Speedometer">
+      <figure class="shot" role="button" tabindex="0" data-caption="7 · Offline GPS Speedometer">
         <img src="store-assets/screenshot-7-offline-gps-speed.png" alt="Offline GPS Speedometer" loading="lazy" />
-        <figcaption><strong>Offline GPS Speedometer</strong><span>km/h · mph · knots · Peak &amp; altitude</span></figcaption>
+        <figcaption><strong>Offline GPS Speedometer</strong><span>km/h · mph · knots · Altitude</span></figcaption>
       </figure>
-      <figure class="shot" data-caption="8 · Private, Safe & 13 Languages">
+      <figure class="shot" role="button" tabindex="0" data-caption="8 · Private, Safe & 13 Languages">
         <img src="store-assets/screenshot-8-privacy-support.png" alt="Privacy, Helpline 139 and settings" loading="lazy" />
-        <figcaption><strong>Privacy &amp; Safety</strong><span>Smart 139 · Masked PNR · Zero ads</span></figcaption>
+        <figcaption><strong>Privacy &amp; Safety</strong><span>Smart 139 · Masked PNR · No ads</span></figcaption>
       </figure>
     </section>
 
@@ -197,12 +198,16 @@
       var cap = document.getElementById('lbCap');
       var closeBtn = document.getElementById('lbClose');
       document.querySelectorAll('.shot').forEach(function (el) {
-        el.addEventListener('click', function () {
+        function open() {
           var s = el.querySelector('img');
           img.src = s.src;
           img.alt = s.alt;
           cap.textContent = el.getAttribute('data-caption') || s.alt;
           lb.classList.add('open');
+        }
+        el.addEventListener('click', open);
+        el.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
         });
       });
       function hide() { lb.classList.remove('open'); }
