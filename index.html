@@ -3,16 +3,20 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>RailTrack — Your journey, stop by stop.</title>
+  <title>RailTrack — Product Showcase &amp; Legal</title>
   <link rel="icon" type="image/png" href="store-assets/app-icon-512x512.png" />
-  <meta name="description" content="RailTrack v1.0.0 — Fast, minimal, privacy-first rail travel companion for Indian trains. Live tracking map, coach position, offline GPS speedometer, 13 Indian languages & Smart 139." />
-  <meta property="og:title" content="RailTrack — Your journey, stop by stop." />
-  <meta property="og:description" content="Live train status, real-time map, coach position, offline GPS speedometer & 13 Indian languages. Zero ads. No account required." />
+  <meta name="description" content="RailTrack v1.0.0 — Live Indian train tracking, offline map tiles, coach positions, GPS speedometer & 13 Indian languages. Available on Google Play. iOS Coming Soon." />
+  <meta property="og:title" content="Product Showcase for RailTrack" />
+  <meta property="og:description" content="Live train status, real-time map, coach position, offline GPS speed & 13 Indian languages. Android on Google Play · iOS Coming Soon." />
   <meta property="og:image" content="store-assets/feature-graphic-1024x500.png" />
-  <link rel="stylesheet" href="styles.css?v=6" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=8" />
 </head>
 <body>
 
+  <!-- Minimal Full-Width Sticky Header -->
   <header class="nav-shell">
     <div class="nav-inner">
       <a class="brand" href="index.html">
@@ -20,236 +24,233 @@
         <span>Rail<b>Track</b></span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="#spotlight">Overview</a>
-        <a href="#screens">Screens</a>
-        <a href="#capabilities">Specs</a>
-        <a href="#languages">Languages</a>
+        <a href="#features">Features</a>
+        <a href="#flow">User Flow</a>
+        <a href="#gallery">Screens</a>
+        <a href="#specs">Specs</a>
         <a href="#legal">Legal</a>
       </nav>
-      <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.railtrack.app.railtrack" target="_blank" rel="noopener">
-        Google Play <span aria-hidden="true">&#8599;</span>
-      </a>
+      <div class="nav-actions">
+        <span class="ios-nav-pill">iOS &middot; Coming Soon</span>
+        <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.railtrack.app.railtrack" target="_blank" rel="noopener">
+          Google Play &#8599;
+        </a>
+      </div>
     </div>
   </header>
 
   <main>
-    <section class="hero">
+    <!-- ═══ BOARD 1: Scram-440 Inspired Full-Width Cover ═══ -->
+    <section class="cover-board">
       <div class="container">
-        <div class="kicker">
-          <span class="dot"></span>
-          <span>RailTrack v1.0.0 &middot; Android &amp; iOS &middot; Independent Platform</span>
-        </div>
-
-        <div class="hero-grid">
-          <h1>Your journey,<br />stop by <em>stop.</em></h1>
-          <div class="hero-side">
-            <p>Built for real Indian rail travel. Real-time route tracking, coach positions, offline GPS speed, and 13 Indian languages—quietly engineered with zero ads and no sign-up.</p>
-            <div class="hero-actions">
-              <a class="btn dark" href="https://play.google.com/store/apps/details?id=com.railtrack.app.railtrack" target="_blank" rel="noopener">
-                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M3.6 2.3a1.6 1.6 0 0 0-.6 1.3v16.8c0 .5.2 1 .6 1.3l.1.1 9.4-9.4v-.2L3.7 2.2l-.1.1zm12.5 12.6-3-3v-.2l3-3 .1.1 3.6 2.1c1 .6 1 1.6 0 2.2l-3.6 2-.1-.2zm-3.1-3-9.3 9.4c.4.4 1.1.5 1.8.1l10.6-6-3.1-3.5zm0-.2 3.1-3.1-10.6-6c-.7-.4-1.4-.3-1.8.1l9.3 9z"/>
-                </svg>
-                Get on Google Play
-              </a>
-              <a class="btn" href="#screens">Explore screens</a>
-            </div>
+        <div class="cover-meta-row">
+          <div class="cover-tag">RailTrack &middot; Version 1.0.0</div>
+          <div class="cover-author">
+            <strong>Aniket Mishra</strong>
+            <span>mishra-aniket.github.io</span>
           </div>
         </div>
 
-        <figure class="hero-visual">
-          <img src="store-assets/hero-train.jpg" alt="Modern Indian express train gliding on tracks at sunrise" />
-          <div class="visual-meta">
-            <div>
-              <div class="label">Edition</div>
-              <div class="val">RailTrack 1.0.0 &middot; Light, Dark &amp; System</div>
-            </div>
-            <div>
-              <div class="label">Architecture</div>
-              <div class="val">Offline-First &middot; CRIS-Ready Adapter</div>
-            </div>
-          </div>
-        </figure>
+        <div class="cover-title-wrap">
+          <span class="script-overlay">Product Showcase for</span>
+          <h1 class="cover-title">Rail<span>Track</span> — <span style="white-space:nowrap;color:#050506;">Live Rail</span></h1>
+        </div>
 
-        <div class="spec-rail" aria-label="Key specifications">
-          <div class="spec-cell">
-            <div class="spec-num">13<span>+</span></div>
-            <div class="spec-label">Indian Languages (incl. RTL)</div>
+        <div class="cover-actions">
+          <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.railtrack.app.railtrack" target="_blank" rel="noopener">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M3.6 2.3a1.6 1.6 0 0 0-.6 1.3v16.8c0 .5.2 1 .6 1.3l.1.1 9.4-9.4v-.2L3.7 2.2l-.1.1zm12.5 12.6-3-3v-.2l3-3 .1.1 3.6 2.1c1 .6 1 1.6 0 2.2l-3.6 2-.1-.2zm-3.1-3-9.3 9.4c.4.4 1.1.5 1.8.1l10.6-6-3.1-3.5zm0-.2 3.1-3.1-10.6-6c-.7-.4-1.4-.3-1.8.1l9.3 9z"/>
+            </svg>
+            Get on Google Play
+          </a>
+          <span class="btn btn-ios" aria-label="iOS App Store Coming Soon">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M16.4 12.8c0-2.1 1.7-3.1 1.8-3.2-1-1.5-2.5-1.7-3.1-1.7-1.3-.1-2.5.8-3.2.8-.7 0-1.7-.8-2.9-.7-1.5 0-2.8.9-3.6 2.2-1.5 2.7-.4 6.6 1.1 8.8.7 1.1 1.6 2.2 2.8 2.2 1.1 0 1.5-.7 2.9-.7 1.3 0 1.7.7 2.9.7 1.2 0 1.9-1.1 2.7-2.2.8-1.2 1.2-2.4 1.2-2.5 0-.1-2.6-1-2.6-3.7zM14.2 6.5c.6-.7 1-1.8.9-2.8-.9 0-2 .6-2.6 1.3-.6.7-1.1 1.7-.9 2.7 1 .1 2-.5 2.6-1.2z"/>
+            </svg>
+            App Store
+            <span class="soon-dot">Coming Soon</span>
+          </span>
+        </div>
+
+        <!-- 3-Phone Staggered Pyramid (100% Real Unedited App Screens!) -->
+        <div class="pyramid-stage">
+          <div class="phone-bezel pyramid-phone left js-shot" role="button" tabindex="0" data-index="3" data-caption="04 · My Trip Companion">
+            <img src="store-assets/raw/mytrip.png?v=1" alt="RailTrack My Trip real screen" />
           </div>
-          <div class="spec-cell">
-            <div class="spec-num">8,698</div>
-            <div class="spec-label">Offline Searchable Stations</div>
+          <div class="phone-bezel pyramid-phone center js-shot" role="button" tabindex="0" data-index="0" data-caption="01 · Live Dashboard">
+            <img src="store-assets/raw/home.png?v=1" alt="RailTrack Live Home real screen" />
           </div>
-          <div class="spec-cell">
-            <div class="spec-num">1,200</div>
-            <div class="spec-label">km/h Satellite GPS Engine</div>
+          <div class="phone-bezel pyramid-phone right js-shot" role="button" tabindex="0" data-index="1" data-caption="02 · Track &amp; Live Map">
+            <img src="store-assets/raw/map.png?v=1" alt="RailTrack Live Map real screen" />
           </div>
-          <div class="spec-cell">
-            <div class="spec-num">0</div>
-            <div class="spec-label">Ad Trackers or Sign-Ups</div>
+        </div>
+      </div>
+
+      <span class="ver-stamp">Light Mode &middot; Real UI</span>
+      <span class="cross-stamp">Cross Platform</span>
+    </section>
+
+    <!-- Prototype / Store Link Bar -->
+    <div class="proto-bar">
+      Want to experience RailTrack on Android? <a href="https://play.google.com/store/apps/details?id=com.railtrack.app.railtrack" target="_blank" rel="noopener">Open Google Play &rarr;</a> &nbsp;&middot;&nbsp; iOS App Store release <strong>coming soon</strong>
+    </div>
+
+    <!-- ═══ BOARD 2: Annotated Features Breakdown (Exact Slide 2 Layout!) ═══ -->
+    <section class="features-board" id="features">
+      <div class="container">
+        <div class="features-layout">
+          <div class="feat-left">
+            <span class="feat-pill">RailTrack 1.0</span>
+            <h2>Features</h2>
+
+            <div class="feat-group">
+              <h3>Live Tracking &amp; Low Network</h3>
+              <ul class="dot-list">
+                <li><span class="bullet g"></span>Real-time route map with Carto Voyager Light/Dark tiles cached for rural low-signal corridors.</li>
+                <li><span class="bullet y"></span>Exact last crossed stations, upcoming halts, platform cues, and delay indicators.</li>
+                <li><span class="bullet r"></span>One-tap Google Maps handoff, Corridor Radar, and Family Pickup Card sharing.</li>
+              </ul>
+            </div>
+
+            <div class="feat-group">
+              <h3>Safety, Comfort &amp; Accessibility</h3>
+              <ul class="dot-list">
+                <li><span class="bullet p"></span>Illustrated coach position strip with pinned seat and Divyangjan (SLRD / PWD) cues.</li>
+                <li><span class="bullet o"></span>Smart 139 / RailMadad draft builder with compact &lt;160-char 2G SMS snapshot.</li>
+                <li><span class="bullet g"></span>13 Indian languages (incl. RTL Urdu), zero ads, and masked local-only PNR storage.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="feat-center">
+            <div class="phone-bezel feat-phone js-shot" role="button" tabindex="0" data-index="1" data-caption="02 · Track &amp; Live Map">
+              <img src="store-assets/raw/map.png?v=1" alt="RailTrack annotated live tracking map screen" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="feat-callouts">
+            <div class="callout">
+              <span>Top Mode Switcher</span>
+              <h4>Map &middot; Track &middot; GPS</h4>
+              <p>Jump effortlessly between the live route map, station-by-station progress list, and offline satellite GPS speedometer.</p>
+            </div>
+            <div class="callout">
+              <span>Real-Time Map Canvas</span>
+              <h4>Crossed Stations &amp; Live Route</h4>
+              <p>Crisp corridor polyline with live moving train pin, average speed badge, crossed stops, and quick zoom controls.</p>
+            </div>
+            <div class="callout">
+              <span>Interactive Bottom Sheet</span>
+              <h4>Dates, Food Halts &amp; Fares</h4>
+              <p>Switch Today, Yesterday, or earlier runs, check the next food halt, inspect all stops &amp; fares, or share a Pickup Card.</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="dark-band" id="spotlight">
+    <!-- ═══ BOARD 3: User Flow — 3 Real Screens with Arrows (Slide 3!) ═══ -->
+    <section class="flow-board" id="flow">
       <div class="container">
-        <div class="band-head">
-          <h2>Engineered for<br />every corridor.</h2>
-          <p>Actual unedited Light Mode captures from RailTrack v1.0.0—built for instant readability on crowded platforms and low-signal routes.</p>
-        </div>
-
-        <article class="spotlight">
-          <div class="spot-copy">
-            <div class="spot-idx">01 / Live Dashboard</div>
-            <h3>Everything essential,<br />at one glance.</h3>
-            <p>Active trip status, live speed badge, quick calendar date filter, one-tap Helpline, and exact last crossed stations—all framed cleanly on Home.</p>
-            <div class="spot-specs">
-              <div><span>Run Dates</span><strong>Today &middot; Yesterday &middot; 7-day</strong></div>
-              <div><span>Quick Edit</span><strong>Boarding &amp; Drop</strong></div>
-              <div><span>Support</span><strong>One-tap 139</strong></div>
-            </div>
-          </div>
-          <div class="spot-media js-shot" role="button" tabindex="0" data-index="0" data-caption="01 · Live Dashboard">
-            <img src="store-assets/screenshot-1-home-screen.png?v=4" alt="RailTrack Live Dashboard real screenshot" loading="lazy" />
-          </div>
-        </article>
-
-        <article class="spotlight flip">
-          <div class="spot-copy">
-            <div class="spot-idx">02 / Track &amp; Live Map</div>
-            <h3>Real-time map tiles,<br />cached for low signal.</h3>
-            <p>Follow the route line, crossed stations, upcoming food halts, Corridor Radar, and Family Pickup Cards—with disk-cached tiles ready when signal drops.</p>
-            <div class="spot-specs">
-              <div><span>Views</span><strong>Map &middot; Track &middot; GPS</strong></div>
-              <div><span>Navigation</span><strong>Google Maps Handoff</strong></div>
-              <div><span>Offline</span><strong>Corridor Tile Cache</strong></div>
-            </div>
-          </div>
-          <div class="spot-media js-shot" role="button" tabindex="0" data-index="1" data-caption="02 · Track &amp; Live Map">
-            <img src="store-assets/screenshot-2-live-tracking.png?v=4" alt="RailTrack Real-Time Map real screenshot" loading="lazy" />
-          </div>
-        </article>
-
-        <article class="spotlight">
-          <div class="spot-copy">
-            <div class="spot-idx">03 / Coach &amp; Smart Tools</div>
-            <h3>Stand in the right<br />zone before arrival.</h3>
-            <p>Illustrated rake strips pin your coach from the Engine and surface Divyangjan (SLRD/PWD) coaches alongside 5-day trends, backup trains, and food halts.</p>
-            <div class="spot-specs">
-              <div><span>Rake Strip</span><strong>Engine &rarr; Guard</strong></div>
-              <div><span>Accessibility</span><strong>SLRD / PWD Cues</strong></div>
-              <div><span>Insights</span><strong>Past Runs &middot; Radar</strong></div>
-            </div>
-          </div>
-          <div class="spot-media js-shot" role="button" tabindex="0" data-index="2" data-caption="03 · Coach Position &amp; Smart Tools">
-            <img src="store-assets/screenshot-3-coach-alarms.png?v=4" alt="RailTrack Coach Position real screenshot" loading="lazy" />
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section" id="screens">
-      <div class="container">
-        <div class="sec-head">
+        <div class="section-top">
           <div>
-            <div class="kicker"><span class="dot"></span><span>Real App Captures &middot; Light Mode</span></div>
-            <h2>All eight screens.</h2>
+            <div class="eyebrow">User Flow &middot; Real App UI</div>
+            <h2>From search to seat.</h2>
           </div>
-          <p>Tap any screen to inspect full size.</p>
+          <p>Three clean steps on every journey—check live running status, customize your boarding station, and find your exact coach.</p>
         </div>
 
-        <div class="gallery">
-          <figure class="shot js-shot" role="button" tabindex="0" data-index="0" data-caption="01 · Live Dashboard">
-            <div class="shot-frame"><img src="store-assets/screenshot-1-home-screen.png?v=4" alt="Live Dashboard" loading="lazy" /></div>
-            <figcaption><span class="shot-num">01</span><div><strong>Live Dashboard</strong><span>Active trip &middot; Helpline &middot; Map tab</span></div></figcaption>
-          </figure>
-          <figure class="shot js-shot" role="button" tabindex="0" data-index="1" data-caption="02 · Track &amp; Live Map">
-            <div class="shot-frame"><img src="store-assets/screenshot-2-live-tracking.png?v=4" alt="Track and Live Map" loading="lazy" /></div>
-            <figcaption><span class="shot-num">02</span><div><strong>Track &amp; Live Map</strong><span>Crossed stops &middot; Food halts</span></div></figcaption>
-          </figure>
-          <figure class="shot js-shot" role="button" tabindex="0" data-index="2" data-caption="03 · Coach &amp; Smart Tools">
-            <div class="shot-frame"><img src="store-assets/screenshot-3-coach-alarms.png?v=4" alt="Coach Position and Smart Tools" loading="lazy" /></div>
-            <figcaption><span class="shot-num">03</span><div><strong>Coach &amp; Smart Tools</strong><span>Find seat &middot; Past runs &middot; Radar</span></div></figcaption>
-          </figure>
-          <figure class="shot js-shot" role="button" tabindex="0" data-index="3" data-caption="04 · My Trip Companion">
-            <div class="shot-frame"><img src="store-assets/screenshot-4-boarding-date.png?v=4" alt="My Trip Companion" loading="lazy" /></div>
-            <figcaption><span class="shot-num">04</span><div><strong>My Trip Companion</strong><span>Wake-up alarm &middot; End trip</span></div></figcaption>
-          </figure>
-          <figure class="shot js-shot" role="button" tabindex="0" data-index="4" data-caption="05 · PNR &amp; Autopilot">
-            <div class="shot-frame"><img src="store-assets/screenshot-5-my-trip-companion.png?v=4" alt="PNR Status and Autopilot" loading="lazy" /></div>
-            <figcaption><span class="shot-num">05</span><div><strong>PNR &amp; Autopilot</strong><span>Masked digits &middot; SMS import</span></div></figcaption>
-          </figure>
-          <figure class="shot js-shot" role="button" tabindex="0" data-index="5" data-caption="06 · Flexible Boarding">
-            <div class="shot-frame"><img src="store-assets/screenshot-6-live-updates-pill.png?v=4" alt="Choose Boarding Station" loading="lazy" /></div>
-            <figcaption><span class="shot-num">06</span><div><strong>Flexible Boarding</strong><span>Day-aware stops &middot; Platforms</span></div></figcaption>
-          </figure>
-          <figure class="shot js-shot" role="button" tabindex="0" data-index="6" data-caption="07 · Speedometer &amp; GPS">
-            <div class="shot-frame"><img src="store-assets/screenshot-7-offline-gps-speed.png?v=4" alt="Live Speed and Offline GPS" loading="lazy" /></div>
-            <figcaption><span class="shot-num">07</span><div><strong>Speedometer &amp; GPS</strong><span>Peak speed &middot; Next stop</span></div></figcaption>
-          </figure>
-          <figure class="shot js-shot" role="button" tabindex="0" data-index="7" data-caption="08 · 13 Indian Languages">
-            <div class="shot-frame"><img src="store-assets/screenshot-8-privacy-support.png?v=4" alt="13 Indian Languages" loading="lazy" /></div>
-            <figcaption><span class="shot-num">08</span><div><strong>13 Indian Languages</strong><span>Instant switch &middot; Zero ads</span></div></figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
+        <div class="flow-strip">
+          <div class="flow-item">
+            <div class="phone-bezel js-shot" role="button" tabindex="0" data-index="0" data-caption="01 · Live Dashboard">
+              <img src="store-assets/raw/home.png?v=1" alt="Step 1 Home Dashboard" loading="lazy" />
+            </div>
+            <strong>1. Track Live Train</strong>
+            <span>Search number, date filter &amp; Helpline</span>
+          </div>
 
-    <section class="section" id="capabilities" style="padding-top: 12px;">
-      <div class="container">
-        <div class="sec-head">
-          <div>
-            <div class="kicker"><span class="dot"></span><span>Architecture &amp; Standards</span></div>
-            <h2>Built quietly, done right.</h2>
-          </div>
-          <p>DPDP Act 2023 aligned &middot; No cloud tracking</p>
-        </div>
+          <div class="flow-arrow" aria-hidden="true">&rarr;</div>
 
-        <div class="cap-grid">
-          <div class="cap">
-            <div class="num">01</div>
-            <h3>Offline-First Resilience</h3>
-            <p>Disk-cached route tiles, offline timetable lookup for 8,698 stations, and a compact under-160-character 2G SMS status card for poor-signal stretches.</p>
+          <div class="flow-item">
+            <div class="phone-bezel js-shot" role="button" tabindex="0" data-index="5" data-caption="06 · Flexible Boarding">
+              <img src="store-assets/raw/boarding.png?v=1" alt="Step 2 Pick Boarding Station" loading="lazy" />
+            </div>
+            <strong>2. Set Your Boarding</strong>
+            <span>Day-aware stops, crossed state &amp; PF</span>
           </div>
-          <div class="cap">
-            <div class="num">02</div>
-            <h3>Native OS Live Surfaces</h3>
-            <p>Glanceable ETA and live progress inside iOS Dynamic Island, Apple Watch, Home widgets, and Android ProgressStyle notifications.</p>
-          </div>
-          <div class="cap">
-            <div class="num">03</div>
-            <h3>Smart 139 / RailMadad</h3>
-            <p>Pre-fills train number, run date, boarding leg, last crossed station, opt-in coach/seat, and optional GPS coordinates for fast help requests.</p>
-          </div>
-          <div class="cap">
-            <div class="num">04</div>
-            <h3>Divyangjan Accessibility</h3>
-            <p>Highlights accessible SLRD / PWD / DIV coaches on the rake strip, supports screen-reader Semantics, voice search, and clean dynamic text scaling.</p>
-          </div>
-          <div class="cap">
-            <div class="num">05</div>
-            <h3>Run-Date Integrity Guard</h3>
-            <p>Validates upstream timestamps against requested origin run dates so stale fallback feeds are never misrepresented as live runs.</p>
-          </div>
-          <div class="cap">
-            <div class="num">06</div>
-            <h3>Privacy-by-Design</h3>
-            <p>Zero ads, no sign-up, masked-by-default encrypted local PNR storage, foreground-only opt-in GPS, and instant one-tap data deletion.</p>
+
+          <div class="flow-arrow" aria-hidden="true">&rarr;</div>
+
+          <div class="flow-item">
+            <div class="phone-bezel js-shot" role="button" tabindex="0" data-index="2" data-caption="03 · Coach &amp; Smart Tools">
+              <img src="store-assets/raw/coaches.png?v=1" alt="Step 3 Coach Position" loading="lazy" />
+            </div>
+            <strong>3. Locate Coach &amp; Tools</strong>
+            <span>Coach strip, food halt &amp; corridor radar</span>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="languages" style="padding-top: 10px;">
+    <!-- ═══ BOARD 4: All 8 Real Screens Full-Width Gallery ═══ -->
+    <section class="gallery-board" id="gallery">
       <div class="container">
-        <div class="sec-head" style="border-bottom: none; margin-bottom: 12px; padding-bottom: 0;">
+        <div class="section-top">
           <div>
-            <div class="kicker"><span class="dot"></span><span>Pan-India Localization</span></div>
-            <h2>13 Indian languages.</h2>
+            <div class="eyebrow">All 8 Real Captures</div>
+            <h2>Light Mode gallery.</h2>
           </div>
-          <p>Switch instantly from Welcome or Settings &middot; Regional TTS</p>
+          <p>Tap any screen to view full size with keyboard arrows (&larr; / &rarr;).</p>
         </div>
-        <div class="lang-wall">
+
+        <div class="gallery-grid">
+          <figure class="g-card js-shot" role="button" tabindex="0" data-index="0">
+            <div class="g-frame"><div class="phone-bezel"><img src="store-assets/raw/home.png?v=1" alt="Live Dashboard" loading="lazy" /></div></div>
+            <figcaption class="g-cap"><span class="idx">01</span><div><strong>Live Dashboard</strong><span>Active trip &middot; Helpline &middot; Map tab</span></div></figcaption>
+          </figure>
+          <figure class="g-card js-shot" role="button" tabindex="0" data-index="1">
+            <div class="g-frame"><div class="phone-bezel"><img src="store-assets/raw/map.png?v=1" alt="Track and Live Map" loading="lazy" /></div></div>
+            <figcaption class="g-cap"><span class="idx">02</span><div><strong>Track &amp; Live Map</strong><span>Live tiles &middot; Food halts &middot; Radar</span></div></figcaption>
+          </figure>
+          <figure class="g-card js-shot" role="button" tabindex="0" data-index="2">
+            <div class="g-frame"><div class="phone-bezel"><img src="store-assets/raw/coaches.png?v=1" alt="Coach Position and Smart Tools" loading="lazy" /></div></div>
+            <figcaption class="g-cap"><span class="idx">03</span><div><strong>Coach &amp; Smart Tools</strong><span>Pinned seat &middot; Past runs &middot; Backup</span></div></figcaption>
+          </figure>
+          <figure class="g-card js-shot" role="button" tabindex="0" data-index="3">
+            <div class="g-frame"><div class="phone-bezel"><img src="store-assets/raw/mytrip.png?v=1" alt="My Trip Companion" loading="lazy" /></div></div>
+            <figcaption class="g-cap"><span class="idx">04</span><div><strong>My Trip Companion</strong><span>Wake-up alarm &middot; End trip &middot; Exits</span></div></figcaption>
+          </figure>
+          <figure class="g-card js-shot" role="button" tabindex="0" data-index="4">
+            <div class="g-frame"><div class="phone-bezel"><img src="store-assets/raw/pnr.png?v=1" alt="PNR Status and Autopilot" loading="lazy" /></div></div>
+            <figcaption class="g-cap"><span class="idx">05</span><div><strong>PNR &amp; Autopilot</strong><span>Masked digits &middot; SMS import</span></div></figcaption>
+          </figure>
+          <figure class="g-card js-shot" role="button" tabindex="0" data-index="5">
+            <div class="g-frame"><div class="phone-bezel"><img src="store-assets/raw/boarding.png?v=1" alt="Flexible Boarding Picker" loading="lazy" /></div></div>
+            <figcaption class="g-cap"><span class="idx">06</span><div><strong>Flexible Boarding</strong><span>Crossed stops &middot; Platform tags</span></div></figcaption>
+          </figure>
+          <figure class="g-card js-shot" role="button" tabindex="0" data-index="6">
+            <div class="g-frame"><div class="phone-bezel"><img src="store-assets/raw/speedometer.png?v=1" alt="Speedometer and GPS" loading="lazy" /></div></div>
+            <figcaption class="g-cap"><span class="idx">07</span><div><strong>Speedometer &amp; GPS</strong><span>Segment est. &middot; Peak &middot; Offline</span></div></figcaption>
+          </figure>
+          <figure class="g-card js-shot" role="button" tabindex="0" data-index="7">
+            <div class="g-frame"><div class="phone-bezel"><img src="store-assets/raw/languages.png?v=1" alt="13 Indian Languages" loading="lazy" /></div></div>
+            <figcaption class="g-cap"><span class="idx">08</span><div><strong>13 Indian Languages</strong><span>Instant switch &middot; Zero ads</span></div></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ Specs & 13 Languages ═══ -->
+    <section class="specs-board" id="specs">
+      <div class="container">
+        <div class="spec-strip">
+          <div class="spec-card"><div class="num">13<em>+</em></div><div class="lbl">Indian Languages (incl. RTL)</div></div>
+          <div class="spec-card"><div class="num">8,698</div><div class="lbl">Offline Searchable Stations</div></div>
+          <div class="spec-card"><div class="num">1,200</div><div class="lbl">km/h Satellite GPS Engine</div></div>
+          <div class="spec-card"><div class="num">0</div><div class="lbl">Ad Trackers or Sign-Ups</div></div>
+        </div>
+
+        <div class="lang-row">
           <span class="lang-item">English</span>
           <span class="lang-item">हिन्दी<small>HI</small></span>
           <span class="lang-item">বাংলা<small>BN</small></span>
@@ -267,57 +268,70 @@
       </div>
     </section>
 
-    <section class="container">
-      <div class="cta-band">
-        <div>
-          <div class="kicker" style="color: #ff9a66; margin-bottom: 6px;">Android &middot; Available on Google Play</div>
-          <h2>Travel lighter.<br />Know every stop.</h2>
-          <p>Free forever. No account. No ad trackers. Install RailTrack v1.0.0 directly from Google Play.</p>
-        </div>
-        <div class="hero-actions">
-          <a class="btn accent" href="https://play.google.com/store/apps/details?id=com.railtrack.app.railtrack" target="_blank" rel="noopener">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M3.6 2.3a1.6 1.6 0 0 0-.6 1.3v16.8c0 .5.2 1 .6 1.3l.1.1 9.4-9.4v-.2L3.7 2.2l-.1.1zm12.5 12.6-3-3v-.2l3-3 .1.1 3.6 2.1c1 .6 1 1.6 0 2.2l-3.6 2-.1-.2zm-3.1-3-9.3 9.4c.4.4 1.1.5 1.8.1l10.6-6-3.1-3.5zm0-.2 3.1-3.1-10.6-6c-.7-.4-1.4-.3-1.8.1l9.3 9z"/>
-            </svg>
-            Download on Google Play
-          </a>
-          <a class="btn ghost-light" href="mailto:contact@aniket.one">Contact</a>
+    <!-- ═══ Download Band: Android Live + iOS Coming Soon ═══ -->
+    <section class="cta-board">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <div class="eyebrow">Cross-Platform Release &middot; v1.0.0</div>
+            <h2>Ready for your next train.</h2>
+            <p>Download RailTrack on Android via Google Play. Native iPhone &amp; Apple Watch release with Dynamic Island is coming soon.</p>
+          </div>
+          <div class="store-buttons">
+            <a class="btn btn-orange" href="https://play.google.com/store/apps/details?id=com.railtrack.app.railtrack" target="_blank" rel="noopener">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3.6 2.3a1.6 1.6 0 0 0-.6 1.3v16.8c0 .5.2 1 .6 1.3l.1.1 9.4-9.4v-.2L3.7 2.2l-.1.1zm12.5 12.6-3-3v-.2l3-3 .1.1 3.6 2.1c1 .6 1 1.6 0 2.2l-3.6 2-.1-.2zm-3.1-3-9.3 9.4c.4.4 1.1.5 1.8.1l10.6-6-3.1-3.5zm0-.2 3.1-3.1-10.6-6c-.7-.4-1.4-.3-1.8.1l9.3 9z"/>
+              </svg>
+              Google Play
+            </a>
+            <span class="btn btn-ios-dark" aria-label="iOS App Store Coming Soon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M16.4 12.8c0-2.1 1.7-3.1 1.8-3.2-1-1.5-2.5-1.7-3.1-1.7-1.3-.1-2.5.8-3.2.8-.7 0-1.7-.8-2.9-.7-1.5 0-2.8.9-3.6 2.2-1.5 2.7-.4 6.6 1.1 8.8.7 1.1 1.6 2.2 2.8 2.2 1.1 0 1.5-.7 2.9-.7 1.3 0 1.7.7 2.9.7 1.2 0 1.9-1.1 2.7-2.2.8-1.2 1.2-2.4 1.2-2.5 0-.1-2.6-1-2.6-3.7zM14.2 6.5c.6-.7 1-1.8.9-2.8-.9 0-2 .6-2.6 1.3-.6.7-1.1 1.7-.9 2.7 1 .1 2-.5 2.6-1.2z"/>
+              </svg>
+              iOS &amp; Watch
+              <span class="soon-dot">Coming Soon</span>
+            </span>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="container" id="legal">
-      <div class="disclaimer">
-        <strong>Independent Platform Disclaimer:</strong> RailTrack (<code>com.railtrack.app.railtrack</code>) is an independent, privately developed geospatial and passenger-experience utility. It is <strong>not affiliated with, endorsed by, sponsored by, or connected to Indian Railways, CRIS, IRCTC, or the Ministry of Railways (Government of India)</strong>. RailTrack does not sell tickets or process railway payments.
-      </div>
-
-      <div class="legal-row">
-        <a class="legal-card" href="privacy.html">
-          <span>01 &middot; Legal</span>
-          <h3>Privacy Policy</h3>
-          <p>DPDP Act 2023 &amp; Google Play Data Safety aligned. Details on local storage, foreground GPS, and encrypted PNR entries.</p>
-        </a>
-        <a class="legal-card" href="terms.html">
-          <span>02 &middot; Legal</span>
-          <h3>Terms &amp; Conditions</h3>
-          <p>Non-affiliation disclaimer, live data accuracy guidance, emergency 112/139 notes, acceptable use, and India jurisdiction.</p>
-        </a>
-        <a class="legal-card" href="delete-data.html">
-          <span>03 &middot; Rights</span>
-          <h3>Data Deletion</h3>
-          <p>Clear step-by-step instructions to remove saved trips, cached maps, encrypted tickets, or all local app data anytime.</p>
-        </a>
-      </div>
-
-      <footer class="site-footer">
-        <span>&copy; 2026 RailTrack &middot; Aniket Mishra &middot; v1.0.0</span>
-        <div style="display:flex;gap:18px;flex-wrap:wrap;">
-          <a href="privacy.html">Privacy</a>
-          <a href="terms.html">Terms</a>
-          <a href="delete-data.html">Delete Data</a>
-          <a href="https://play.google.com/store/apps/details?id=com.railtrack.app.railtrack" target="_blank" rel="noopener">Google Play &#8599;</a>
+    <!-- ═══ Legal & Footer ═══ -->
+    <section class="legal-wrap" id="legal">
+      <div class="container">
+        <div class="disclaimer">
+          <strong>Independent Platform Disclaimer:</strong> RailTrack (<code>com.railtrack.app.railtrack</code>) is an independent, privately developed geospatial and passenger-experience utility. It is <strong>not affiliated with, endorsed by, sponsored by, or connected to Indian Railways, CRIS, IRCTC, or the Ministry of Railways (Government of India)</strong>. RailTrack does not sell tickets or process railway payments.
         </div>
-      </footer>
+
+        <div class="legal-row">
+          <a class="legal-card" href="privacy.html">
+            <span>01 &middot; Legal</span>
+            <h3>Privacy Policy</h3>
+            <p>DPDP Act 2023 &amp; Google Play Data Safety aligned. Local storage, foreground GPS, and encrypted PNR entries.</p>
+          </a>
+          <a class="legal-card" href="terms.html">
+            <span>02 &middot; Legal</span>
+            <h3>Terms &amp; Conditions</h3>
+            <p>Non-affiliation disclaimer, live data accuracy notes, emergency 112/139 guidance, and India jurisdiction.</p>
+          </a>
+          <a class="legal-card" href="delete-data.html">
+            <span>03 &middot; Rights</span>
+            <h3>Data Deletion</h3>
+            <p>Clear steps to remove saved trips, cached maps, encrypted tickets, or all local app data anytime.</p>
+          </a>
+        </div>
+
+        <footer class="site-footer">
+          <span>&copy; 2026 RailTrack &middot; Aniket Mishra &middot; v1.0.0</span>
+          <div style="display:flex;gap:18px;flex-wrap:wrap;">
+            <a href="privacy.html">Privacy</a>
+            <a href="terms.html">Terms</a>
+            <a href="delete-data.html">Delete Data</a>
+            <a href="mailto:contact@aniket.one">contact@aniket.one</a>
+            <a href="https://play.google.com/store/apps/details?id=com.railtrack.app.railtrack" target="_blank" rel="noopener">Google Play &#8599;</a>
+          </div>
+        </footer>
+      </div>
     </section>
   </main>
 
@@ -332,14 +346,14 @@
   <script>
     (function () {
       var slides = [
-        { src: 'store-assets/screenshot-1-home-screen.png?v=4', cap: '01 · Live Dashboard' },
-        { src: 'store-assets/screenshot-2-live-tracking.png?v=4', cap: '02 · Track & Live Map' },
-        { src: 'store-assets/screenshot-3-coach-alarms.png?v=4', cap: '03 · Coach & Smart Tools' },
-        { src: 'store-assets/screenshot-4-boarding-date.png?v=4', cap: '04 · My Trip Companion' },
-        { src: 'store-assets/screenshot-5-my-trip-companion.png?v=4', cap: '05 · PNR & Autopilot' },
-        { src: 'store-assets/screenshot-6-live-updates-pill.png?v=4', cap: '06 · Flexible Boarding' },
-        { src: 'store-assets/screenshot-7-offline-gps-speed.png?v=4', cap: '07 · Speedometer & GPS' },
-        { src: 'store-assets/screenshot-8-privacy-support.png?v=4', cap: '08 · 13 Indian Languages' }
+        { src: 'store-assets/raw/home.png?v=1', cap: '01 · Live Dashboard' },
+        { src: 'store-assets/raw/map.png?v=1', cap: '02 · Track & Live Map' },
+        { src: 'store-assets/raw/coaches.png?v=1', cap: '03 · Coach & Smart Tools' },
+        { src: 'store-assets/raw/mytrip.png?v=1', cap: '04 · My Trip Companion' },
+        { src: 'store-assets/raw/pnr.png?v=1', cap: '05 · PNR & Autopilot' },
+        { src: 'store-assets/raw/boarding.png?v=1', cap: '06 · Flexible Boarding' },
+        { src: 'store-assets/raw/speedometer.png?v=1', cap: '07 · Speedometer & GPS' },
+        { src: 'store-assets/raw/languages.png?v=1', cap: '08 · 13 Indian Languages' }
       ];
       var idx = 0;
       var lb = document.getElementById('lightbox');
