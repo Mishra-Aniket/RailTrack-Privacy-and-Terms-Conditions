@@ -85,9 +85,9 @@ a { color: inherit; text-decoration: none; }
   max-width: var(--max);
   margin: 0 auto;
   padding: 13px clamp(20px, 3.6vw, 48px);
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  justify-content: space-between;
   gap: 16px;
 }
 .brand {
@@ -97,6 +97,7 @@ a { color: inherit; text-decoration: none; }
   font-size: 1.12rem;
   font-weight: 800;
   letter-spacing: -0.03em;
+  justify-self: start;
 }
 .brand-icon {
   width: 32px;
@@ -108,7 +109,8 @@ a { color: inherit; text-decoration: none; }
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 30px;
+  justify-content: center;
+  gap: 28px;
 }
 .nav-links a {
   font-size: 0.88rem;
@@ -121,7 +123,9 @@ a { color: inherit; text-decoration: none; }
 .nav-actions {
   display: flex;
   align-items: center;
+  justify-content: flex-end;
   gap: 10px;
+  justify-self: end;
 }
 .ios-nav-pill {
   display: inline-flex;
@@ -150,7 +154,8 @@ a { color: inherit; text-decoration: none; }
 }
 .nav-cta:hover { background: var(--orange); transform: translateY(-1px); }
 
-@media (max-width: 920px) {
+@media (max-width: 960px) {
+  .nav-inner { grid-template-columns: auto 1fr; }
   .nav-links { display: none; }
 }
 @media (max-width: 540px) {
@@ -338,27 +343,30 @@ a { color: inherit; text-decoration: none; }
 .pyramid-phone.center:hover { transform: translateY(-10px); }
 .pyramid-phone.right:hover { transform: translateX(-26px) translateY(42px) scale(0.93); }
 
+.ver-stamp {
+  position: absolute;
+  left: clamp(20px, 3.6vw, 48px);
+  bottom: 20px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  z-index: 6;
+}
 .cross-stamp {
   position: absolute;
   right: clamp(20px, 3.6vw, 48px);
-  bottom: 22px;
-  font-size: 0.78rem;
+  bottom: 20px;
+  font-size: 0.72rem;
   font-weight: 800;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--purple);
   z-index: 6;
 }
-.ver-stamp {
-  position: absolute;
-  left: clamp(20px, 3.6vw, 48px);
-  bottom: 22px;
-  font-size: 0.74rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--muted);
-  z-index: 6;
+@media (max-width: 1180px) {
+  .cross-stamp, .ver-stamp { display: none; }
 }
 @media (max-width: 760px) {
   .pyramid-phone.left { transform: translateX(28px) translateY(44px) scale(0.86); }
@@ -984,10 +992,13 @@ footer {
   .doc { padding: 24px 20px; }
 }
 
-/* ═══ Theme Toggle (Scram-440 Swatch Style) ═══ */
+/* ═══ Theme Toggle (Perfectly Centered SVG) ═══ */
 .theme-btn {
   width: 36px;
   height: 36px;
+  padding: 0;
+  margin: 0;
+  line-height: 0;
   border-radius: 999px;
   border: 1px solid var(--line);
   background: var(--bg);
@@ -996,11 +1007,16 @@ footer {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 1rem;
-  transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+  transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease, color 0.18s ease;
   flex-shrink: 0;
 }
-.theme-btn:hover { border-color: var(--purple); transform: rotate(18deg); }
+.theme-btn svg {
+  display: block;
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+.theme-btn:hover { border-color: var(--purple); transform: scale(1.06); }
 
 .script-overlay.indic {
   font-family: 'PJS', -apple-system, 'Noto Sans Devanagari', sans-serif;
@@ -1052,14 +1068,17 @@ footer {
   background: var(--bg);
   color: var(--ink);
   border-radius: 999px;
-  padding: 9px 16px;
+  padding: 8px 14px;
   font-family: inherit;
-  font-size: 0.94rem;
+  font-size: 0.88rem;
   font-weight: 700;
+  line-height: 1.2;
   cursor: pointer;
   display: inline-flex;
-  align-items: baseline;
-  gap: 6px;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  white-space: nowrap;
   transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease, transform 0.15s ease;
 }
 .lang-btn small {
@@ -1254,13 +1273,30 @@ footer {
 [data-theme="dark"] .doc li,
 [data-theme="dark"] .doc p { color: #c7ccd6; }
 [data-theme="dark"] .btn-play { background: #f4f5f8; color: #0f1012; border-color: #f4f5f8; }
+[data-theme="dark"] .lang-preview { background: #171a24; border-color: rgba(255, 255, 255, 0.14); }
+[data-theme="dark"] .lang-preview-meta { color: #d5b8ff; }
+[data-theme="dark"] .lang-btn { background: #171a24; border-color: rgba(255, 255, 255, 0.14); color: #f3f4f8; }
+[data-theme="dark"] .lang-btn.active { background: #f4f5f8; border-color: #f4f5f8; color: #0c0d11; }
+[data-theme="dark"] .lang-btn.active small { color: rgba(12, 13, 17, 0.65); }
+[data-theme="dark"] .theme-btn { background: #171a24; border-color: rgba(255, 255, 255, 0.18); color: #fde68a; }
+[data-theme="dark"] .rm-badge.live { color: #4ade80; }
+[data-theme="dark"] .rm-badge.soon { color: #d0adff; }
+[data-theme="dark"] .rm-badge.ready { color: #ff9a66; }
 [data-theme="dark"] .btn-play:hover { background: var(--orange); color: #fff; border-color: var(--orange); }
 [data-theme="dark"] .btn-ios { background: rgba(255, 255, 255, 0.08); color: #f4f5f8; border-color: rgba(255, 255, 255, 0.2); }
 [data-theme="dark"] .soon-dot,
 [data-theme="dark"] .ios-nav-pill,
 [data-theme="dark"] .feat-pill { background: rgba(157, 91, 230, 0.24); color: #e2c8ff; }
+[data-theme="dark"] .callout span,
+[data-theme="dark"] .section-top .eyebrow,
+[data-theme="dark"] .g-cap .idx,
+[data-theme="dark"] .legal-card span,
+[data-theme="dark"] .cover-tag,
+[data-theme="dark"] .cross-stamp,
+[data-theme="dark"] .faq-item summary::after { color: #c89eff; }
 [data-theme="dark"] .flow-arrow { background: #1a1e28; border-color: rgba(255, 255, 255, 0.2); color: #fff; }
 [data-theme="dark"] .nav-cta { background: #f4f5f8; color: #0c0d11; }
 [data-theme="dark"] .nav-cta:hover { background: var(--orange); color: #fff; }
-[data-theme="dark"] .lang-btn.active { background: #f4f5f8; border-color: #f4f5f8; color: #0c0d11; }
-[data-theme="dark"] .lang-btn.active small { color: rgba(12, 13, 17, 0.65); }
+[data-theme="dark"] .tag { background: #1a1d26; border-color: rgba(255, 255, 255, 0.14); color: #f4f5f8; }
+[data-theme="dark"] .topbar nav a:hover,
+[data-theme="dark"] .topbar nav a.active { background: #f4f5f8; color: #0c0d11; }

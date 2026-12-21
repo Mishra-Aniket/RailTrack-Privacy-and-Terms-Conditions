@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=9" />
+  <link rel="stylesheet" href="styles.css?v=10" />
 </head>
 <body>
 
@@ -32,7 +32,11 @@
         <a href="#legal">Legal</a>
       </nav>
       <div class="nav-actions">
-        <button class="theme-btn" id="themeToggle" type="button" aria-label="Switch Light or Dark theme" title="Toggle Light / Dark theme">&#9790;</button>
+        <button class="theme-btn" id="themeToggle" type="button" aria-label="Switch Light or Dark theme" title="Toggle Light / Dark theme">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
         <span class="ios-nav-pill">iOS &middot; Coming Soon</span>
         <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.railtrack.app.railtrack" target="_blank" rel="noopener">
           Google Play &#8599;
@@ -266,7 +270,7 @@
           <div class="lang-preview-meta" id="langPreviewMeta">English &middot; EN</div>
         </div>
 
-        <div class="lang-row" style="border-top:none;padding-top:4px;gap:10px 10px;" id="langButtons">
+        <div class="lang-row" style="border-top:none;padding-top:4px;gap:8px;justify-content:center;" id="langButtons">
           <button class="lang-btn active" type="button" data-code="EN" data-name="English" data-dir="ltr" data-phrase="Your Journey stop by stop">English <small>EN</small></button>
           <button class="lang-btn" type="button" data-code="HI" data-name="Hindi" data-dir="ltr" data-phrase="आपकी यात्रा, हर स्टेशन पर">हिन्दी <small>HI</small></button>
           <button class="lang-btn" type="button" data-code="BN" data-name="Bengali" data-dir="ltr" data-phrase="আপনার যাত্রা, প্রতিটি স্টেশনে">বাংলা <small>BN</small></button>
@@ -438,16 +442,18 @@
 
   <script>
     (function () {
-      // Theme Toggle (Light / Dark)
+      // Theme Toggle (Light / Dark) with crisp centered inline SVG
       var root = document.documentElement;
       var tBtn = document.getElementById('themeToggle');
+      var MOON_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+      var SUN_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>';
       function applyTheme(mode) {
         if (mode === 'dark') {
           root.setAttribute('data-theme', 'dark');
-          tBtn.innerHTML = '&#9728;';
+          tBtn.innerHTML = SUN_SVG;
         } else {
           root.removeAttribute('data-theme');
-          tBtn.innerHTML = '&#9790;';
+          tBtn.innerHTML = MOON_SVG;
         }
         try { localStorage.setItem('rt_site_theme', mode); } catch (_) {}
       }
