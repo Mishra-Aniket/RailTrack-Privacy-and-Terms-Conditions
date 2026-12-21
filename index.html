@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=10" />
+  <link rel="stylesheet" href="styles.css?v=11" />
 </head>
 <body>
 
@@ -37,7 +37,7 @@
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
           </svg>
         </button>
-        <span class="ios-nav-pill">iOS &middot; Coming Soon</span>
+        <button class="ios-nav-pill ios-pill-btn js-open-ios" type="button">iOS Beta (.ipa)</button>
         <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.railtrack.app.railtrack" target="_blank" rel="noopener">
           Google Play &#8599;
         </a>
@@ -69,13 +69,13 @@
             </svg>
             Get on Google Play
           </a>
-          <span class="btn btn-ios" aria-label="iOS App Store Coming Soon">
+          <button class="btn btn-ios js-open-ios" type="button" aria-label="Download iOS Sideload Beta IPA">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M16.4 12.8c0-2.1 1.7-3.1 1.8-3.2-1-1.5-2.5-1.7-3.1-1.7-1.3-.1-2.5.8-3.2.8-.7 0-1.7-.8-2.9-.7-1.5 0-2.8.9-3.6 2.2-1.5 2.7-.4 6.6 1.1 8.8.7 1.1 1.6 2.2 2.8 2.2 1.1 0 1.5-.7 2.9-.7 1.3 0 1.7.7 2.9.7 1.2 0 1.9-1.1 2.7-2.2.8-1.2 1.2-2.4 1.2-2.5 0-.1-2.6-1-2.6-3.7zM14.2 6.5c.6-.7 1-1.8.9-2.8-.9 0-2 .6-2.6 1.3-.6.7-1.1 1.7-.9 2.7 1 .1 2-.5 2.6-1.2z"/>
             </svg>
-            App Store
-            <span class="soon-dot">Coming Soon</span>
-          </span>
+            iOS Beta
+            <span class="soon-dot">Sideload .ipa</span>
+          </button>
           <a class="btn" href="assets/RailTrack_Railways_CRIS_Pitch.pdf" target="_blank" rel="noopener" style="border-color: var(--line); background: transparent;">
             &#8595; Pitch PDF
           </a>
@@ -99,7 +99,7 @@
     </section>
 
     <div class="proto-bar">
-      Want to experience RailTrack on Android? <a href="https://play.google.com/store/apps/details?id=com.railtrack.app.railtrack" target="_blank" rel="noopener">Open Google Play &rarr;</a> &nbsp;&middot;&nbsp; iOS App Store release <strong>coming soon</strong> &nbsp;&middot;&nbsp; <a href="assets/RailTrack_Railways_CRIS_Pitch.pdf" target="_blank" rel="noopener">1-Page CRIS Brief PDF</a>
+      Android live on <a href="https://play.google.com/store/apps/details?id=com.railtrack.app.railtrack" target="_blank" rel="noopener">Google Play &rarr;</a> &nbsp;&middot;&nbsp; iPhone users can try the <a href="#ios-beta" class="js-open-ios">unofficial iOS Beta (.ipa)</a> &nbsp;&middot;&nbsp; <a href="assets/RailTrack_Railways_CRIS_Pitch.pdf" target="_blank" rel="noopener">1-Page CRIS Brief PDF</a>
     </div>
 
     <!-- ═══ BOARD 2: Annotated Features Breakdown ═══ -->
@@ -372,12 +372,12 @@
                 </svg>
                 Google Play
               </a>
-              <span class="btn btn-ios-dark" aria-label="iOS App Store Coming Soon">
+              <button class="btn btn-ios-dark js-open-ios" type="button" aria-label="Download iOS Sideload Beta IPA">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path d="M16.4 12.8c0-2.1 1.7-3.1 1.8-3.2-1-1.5-2.5-1.7-3.1-1.7-1.3-.1-2.5.8-3.2.8-.7 0-1.7-.8-2.9-.7-1.5 0-2.8.9-3.6 2.2-1.5 2.7-.4 6.6 1.1 8.8.7 1.1 1.6 2.2 2.8 2.2 1.1 0 1.5-.7 2.9-.7 1.3 0 1.7.7 2.9.7 1.2 0 1.9-1.1 2.7-2.2.8-1.2 1.2-2.4 1.2-2.5 0-.1-2.6-1-2.6-3.7zM14.2 6.5c.6-.7 1-1.8.9-2.8-.9 0-2 .6-2.6 1.3-.6.7-1.1 1.7-.9 2.7 1 .1 2-.5 2.6-1.2z"/>
                 </svg>
-                iOS &amp; Watch <span class="soon-dot">Soon</span>
-              </span>
+                iOS Beta <span class="soon-dot">.IPA</span>
+              </button>
               <a class="btn btn-pdf-dark" href="assets/RailTrack_Railways_CRIS_Pitch.pdf" target="_blank" rel="noopener">
                 &#8595; Download Pitch PDF
               </a>
@@ -431,6 +431,31 @@
       </div>
     </section>
   </main>
+
+  <div class="ios-modal" id="iosModal" role="dialog" aria-modal="true" aria-label="iOS Sideload Beta">
+    <div class="ios-card">
+      <button class="ios-close" id="iosClose" type="button" aria-label="Close">&times;</button>
+      <div class="eyebrow">iOS Beta &middot; Unofficial Sideload</div>
+      <h3>Install RailTrack on iPhone</h3>
+      <p>Official App Store &amp; TestFlight are coming soon. Until then, advanced users can install our unsigned <strong>v1.0.0 (.ipa)</strong> build using AltStore or Sideloadly.</p>
+      <ol class="ios-steps">
+        <li>Download <strong>RailTrack-v1.0.0-unsigned.ipa</strong> (11 MB) below.</li>
+        <li>Open <strong>Sideloadly</strong> or <strong>AltStore</strong> on your Mac / Windows PC with your iPhone connected.</li>
+        <li>Sign with your own Apple ID and install. Trust the developer profile in <em>Settings &rarr; General &rarr; VPN &amp; Device Management</em>.</li>
+      </ol>
+      <div class="ios-note">
+        <strong>Note:</strong> Free Apple IDs require refreshing the app every <strong>7 days</strong>. Home Widgets / Watch / Dynamic Island extensions may need matching bundle IDs when re-signed with a personal Apple ID.
+      </div>
+      <div class="ios-modal-actions">
+        <a class="btn btn-play" href="https://github.com/Mishra-Aniket/RailTrack-Privacy-and-Terms-Conditions/releases/download/v1.0.0-ios-beta/RailTrack-v1.0.0-unsigned.ipa" target="_blank" rel="noopener">
+          &#8595; Download .IPA (11 MB)
+        </a>
+        <a class="btn btn-ios" href="mailto:contact@aniket.one?subject=RailTrack%20iOS%20TestFlight%20Waitlist">
+          Request TestFlight
+        </a>
+      </div>
+    </div>
+  </div>
 
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview">
     <button class="lb-btn lightbox-close" id="lbClose" aria-label="Close">&times;</button>
@@ -522,11 +547,20 @@
       document.getElementById('lbNext').addEventListener('click', function (e) { e.stopPropagation(); show(idx + 1); });
       lb.addEventListener('click', function (e) { if (e.target === lb) hide(); });
       document.addEventListener('keydown', function (e) {
+        if (iosModal.classList.contains('open') && e.key === 'Escape') { iosModal.classList.remove('open'); return; }
         if (!lb.classList.contains('open')) return;
         if (e.key === 'Escape') hide();
         if (e.key === 'ArrowLeft') show(idx - 1);
         if (e.key === 'ArrowRight') show(idx + 1);
       });
+
+      // iOS Sideload Beta Modal
+      var iosModal = document.getElementById('iosModal');
+      document.querySelectorAll('.js-open-ios').forEach(function (el) {
+        el.addEventListener('click', function (e) { e.preventDefault(); iosModal.classList.add('open'); });
+      });
+      document.getElementById('iosClose').addEventListener('click', function () { iosModal.classList.remove('open'); });
+      iosModal.addEventListener('click', function (e) { if (e.target === iosModal) iosModal.classList.remove('open'); });
     })();
   </script>
 </body>
