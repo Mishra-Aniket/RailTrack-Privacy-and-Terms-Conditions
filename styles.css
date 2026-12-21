@@ -193,7 +193,9 @@ a { color: inherit; text-decoration: none; }
   text-transform: uppercase;
   color: var(--ink);
 }
-.cover-author span { color: var(--muted); }
+.cover-author span,
+.cover-author a { color: var(--muted); transition: color 0.15s ease; }
+.cover-author a:hover { color: var(--orange); }
 
 .cover-title-wrap {
   position: relative;
