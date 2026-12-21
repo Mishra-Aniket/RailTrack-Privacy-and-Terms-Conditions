@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=8" />
+  <link rel="stylesheet" href="styles.css?v=9" />
 </head>
 <body>
 
@@ -27,10 +27,12 @@
         <a href="#features">Features</a>
         <a href="#flow">User Flow</a>
         <a href="#gallery">Screens</a>
-        <a href="#specs">Specs</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#faq">FAQ</a>
         <a href="#legal">Legal</a>
       </nav>
       <div class="nav-actions">
+        <button class="theme-btn" id="themeToggle" type="button" aria-label="Switch Light or Dark theme" title="Toggle Light / Dark theme">&#9790;</button>
         <span class="ios-nav-pill">iOS &middot; Coming Soon</span>
         <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.railtrack.app.railtrack" target="_blank" rel="noopener">
           Google Play &#8599;
@@ -52,7 +54,7 @@
         </div>
 
         <div class="cover-title-wrap">
-          <span class="script-overlay">Your Journey stop by stop</span>
+          <span class="script-overlay" id="heroTagline">Your Journey stop by stop</span>
           <h1 class="cover-title">Rail<span>Track</span> — <span style="white-space:nowrap;color:#050506;">Live Rail</span></h1>
         </div>
 
@@ -70,9 +72,11 @@
             App Store
             <span class="soon-dot">Coming Soon</span>
           </span>
+          <a class="btn" href="assets/RailTrack_Railways_CRIS_Pitch.pdf" target="_blank" rel="noopener" style="border-color: var(--line); background: transparent;">
+            &#8595; Pitch PDF
+          </a>
         </div>
 
-        <!-- 3-Phone Staggered Pyramid (100% Real Unedited App Screens!) -->
         <div class="pyramid-stage">
           <div class="phone-bezel pyramid-phone left js-shot" role="button" tabindex="0" data-index="3" data-caption="04 · My Trip Companion">
             <img src="store-assets/raw/mytrip.png?v=1" alt="RailTrack My Trip real screen" />
@@ -90,12 +94,11 @@
       <span class="cross-stamp">Cross Platform</span>
     </section>
 
-    <!-- Prototype / Store Link Bar -->
     <div class="proto-bar">
-      Want to experience RailTrack on Android? <a href="https://play.google.com/store/apps/details?id=com.railtrack.app.railtrack" target="_blank" rel="noopener">Open Google Play &rarr;</a> &nbsp;&middot;&nbsp; iOS App Store release <strong>coming soon</strong>
+      Want to experience RailTrack on Android? <a href="https://play.google.com/store/apps/details?id=com.railtrack.app.railtrack" target="_blank" rel="noopener">Open Google Play &rarr;</a> &nbsp;&middot;&nbsp; iOS App Store release <strong>coming soon</strong> &nbsp;&middot;&nbsp; <a href="assets/RailTrack_Railways_CRIS_Pitch.pdf" target="_blank" rel="noopener">1-Page CRIS Brief PDF</a>
     </div>
 
-    <!-- ═══ BOARD 2: Annotated Features Breakdown (Exact Slide 2 Layout!) ═══ -->
+    <!-- ═══ BOARD 2: Annotated Features Breakdown ═══ -->
     <section class="features-board" id="features">
       <div class="container">
         <div class="features-layout">
@@ -149,7 +152,7 @@
       </div>
     </section>
 
-    <!-- ═══ BOARD 3: User Flow — 3 Real Screens with Arrows (Slide 3!) ═══ -->
+    <!-- ═══ BOARD 3: User Flow ═══ -->
     <section class="flow-board" id="flow">
       <div class="container">
         <div class="section-top">
@@ -240,7 +243,7 @@
       </div>
     </section>
 
-    <!-- ═══ Specs & 13 Languages ═══ -->
+    <!-- ═══ Specs + Interactive 13-Language Live Preview ═══ -->
     <section class="specs-board" id="specs">
       <div class="container">
         <div class="spec-strip">
@@ -250,47 +253,136 @@
           <div class="spec-card"><div class="num">0</div><div class="lbl">Ad Trackers or Sign-Ups</div></div>
         </div>
 
-        <div class="lang-row">
-          <span class="lang-item">English</span>
-          <span class="lang-item">हिन्दी<small>HI</small></span>
-          <span class="lang-item">বাংলা<small>BN</small></span>
-          <span class="lang-item">मराठी<small>MR</small></span>
-          <span class="lang-item">తెలుగు<small>TE</small></span>
-          <span class="lang-item">தமிழ்<small>TA</small></span>
-          <span class="lang-item">ગુજરાતી<small>GU</small></span>
-          <span class="lang-item">ಕನ್ನಡ<small>KN</small></span>
-          <span class="lang-item">മലയാളം<small>ML</small></span>
-          <span class="lang-item">ਪੰਜਾਬੀ<small>PA</small></span>
-          <span class="lang-item">ଓଡ଼ିଆ<small>OR</small></span>
-          <span class="lang-item"><span dir="rtl">اردو</span><small>UR &middot; RTL</small></span>
-          <span class="lang-item">অসমীয়া<small>AS</small></span>
+        <div class="lang-head">
+          <div>
+            <div class="eyebrow" style="font-size:0.72rem;font-weight:800;letter-spacing:0.16em;text-transform:uppercase;color:var(--purple);margin-bottom:6px;">Interactive Preview</div>
+            <h2 style="margin:0;font-size:clamp(1.65rem,2.8vw,2.3rem);font-weight:800;letter-spacing:-0.03em;">Tap any language to preview.</h2>
+          </div>
+          <span style="font-size:0.88rem;color:var(--muted);">Updates the hero tagline live too &uarr;</span>
+        </div>
+
+        <div class="lang-preview">
+          <div class="lang-preview-text" id="langPreviewText">Your Journey stop by stop</div>
+          <div class="lang-preview-meta" id="langPreviewMeta">English &middot; EN</div>
+        </div>
+
+        <div class="lang-row" style="border-top:none;padding-top:4px;gap:10px 10px;" id="langButtons">
+          <button class="lang-btn active" type="button" data-code="EN" data-name="English" data-dir="ltr" data-phrase="Your Journey stop by stop">English <small>EN</small></button>
+          <button class="lang-btn" type="button" data-code="HI" data-name="Hindi" data-dir="ltr" data-phrase="आपकी यात्रा, हर स्टेशन पर">हिन्दी <small>HI</small></button>
+          <button class="lang-btn" type="button" data-code="BN" data-name="Bengali" data-dir="ltr" data-phrase="আপনার যাত্রা, প্রতিটি স্টেশনে">বাংলা <small>BN</small></button>
+          <button class="lang-btn" type="button" data-code="MR" data-name="Marathi" data-dir="ltr" data-phrase="तुमचा प्रवास, प्रत्येक थांब्यावर">मराठी <small>MR</small></button>
+          <button class="lang-btn" type="button" data-code="TE" data-name="Telugu" data-dir="ltr" data-phrase="మీ ప్రయాణం, ప్రతి స్టేషన్ వద్ద">తెలుగు <small>TE</small></button>
+          <button class="lang-btn" type="button" data-code="TA" data-name="Tamil" data-dir="ltr" data-phrase="உங்கள் பயணம், ஒவ்வொரு நிறுத்தத்திலும்">தமிழ் <small>TA</small></button>
+          <button class="lang-btn" type="button" data-code="GU" data-name="Gujarati" data-dir="ltr" data-phrase="તમારી મુસાફરી, દરેક સ્ટેશન પર">ગુજરાતી <small>GU</small></button>
+          <button class="lang-btn" type="button" data-code="KN" data-name="Kannada" data-dir="ltr" data-phrase="ನಿಮ್ಮ ಪ್ರಯಾಣ, ಪ್ರತಿ ನಿಲ್ದಾಣದಲ್ಲಿ">ಕನ್ನಡ <small>KN</small></button>
+          <button class="lang-btn" type="button" data-code="ML" data-name="Malayalam" data-dir="ltr" data-phrase="നിങ്ങളുടെ യാത്ര, ഓരോ സ്റ്റേഷനിലും">മലയാളം <small>ML</small></button>
+          <button class="lang-btn" type="button" data-code="PA" data-name="Punjabi" data-dir="ltr" data-phrase="ਤੁਹਾਡੀ ਯਾਤਰਾ, ਹਰ ਸਟੇਸ਼ਨ 'ਤੇ">ਪੰਜਾਬੀ <small>PA</small></button>
+          <button class="lang-btn" type="button" data-code="OR" data-name="Odia" data-dir="ltr" data-phrase="ଆପଣଙ୍କ ଯାତ୍ରା, ପ୍ରତି ଷ୍ଟେସନରେ">ଓଡ଼ିଆ <small>OR</small></button>
+          <button class="lang-btn" type="button" data-code="UR" data-name="Urdu · RTL" data-dir="rtl" data-phrase="آپ کا سفر، ہر اسٹیشن پر"><span dir="rtl">اردو</span> <small>UR</small></button>
+          <button class="lang-btn" type="button" data-code="AS" data-name="Assamese" data-dir="ltr" data-phrase="আপোনাৰ যাত্ৰা, প্ৰতিটো ষ্টেচনত">অসমীয়া <small>AS</small></button>
         </div>
       </div>
     </section>
 
-    <!-- ═══ Download Band: Android Live + iOS Coming Soon ═══ -->
+    <!-- ═══ Roadmap Strip ═══ -->
+    <section class="roadmap-board" id="roadmap">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <div class="eyebrow">Release Roadmap</div>
+            <h2>Built to keep evolving.</h2>
+          </div>
+          <p>Automated signed releases via GitHub Actions with pluggable official-feed readiness.</p>
+        </div>
+
+        <div class="roadmap-grid">
+          <div class="rm-step">
+            <div class="rm-badge live"><span class="rm-dot"></span>Live &middot; Android v1.0.0</div>
+            <h3>Google Play Release</h3>
+            <p>Live tracking map, coach position strip, My Trip wake-up alarms, PNR lookup, GPS speedometer, and 13 Indian languages now on Android.</p>
+          </div>
+          <div class="rm-step">
+            <div class="rm-badge soon"><span class="rm-dot"></span>Coming Soon &middot; iOS</div>
+            <h3>iPhone &amp; Apple Watch</h3>
+            <p>Native Dynamic Island live progress pills, lock-screen ETAs, Home widgets, and companion Watch glance views arriving next.</p>
+          </div>
+          <div class="rm-step">
+            <div class="rm-badge ready"><span class="rm-dot"></span>Architecture Ready</div>
+            <h3>Official CRIS / NTES Adapter</h3>
+            <p>Pluggable <code>OfficialCrisProvider</code> contract is engineered for direct NTES / COA / PRS sandbox integration with zero UI rewrite.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ Minimal FAQ Accordion ═══ -->
+    <section class="faq-board" id="faq">
+      <div class="container">
+        <div class="section-top" style="margin-bottom:26px;">
+          <div>
+            <div class="eyebrow">FAQ</div>
+            <h2>Quick answers.</h2>
+          </div>
+          <p>Everything users, testers &amp; reviewers usually ask.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Is RailTrack completely free and ad-free?</summary>
+            <p>Yes. RailTrack v1.0.0 has zero advertising SDKs, no paid lockouts for core tracking, no account sign-up, and no cross-app tracking.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Does RailTrack work offline or on weak 2G/3G signals?</summary>
+            <p>Yes. Map tiles are disk-cached along your route, 8,698 stations are searchable offline, satellite GPS speedometer &amp; geofence wake-up alarms run on-device without mobile data, and Smart 139 includes a compact &lt;160-character 2G SMS draft.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How is my PNR and location data protected?</summary>
+            <p>PNR numbers are masked in lists by default and stored encrypted locally only if you opt in. Location is foreground-only and opt-in (<code>ACCESS_BACKGROUND_LOCATION</code> is not requested) for live GPS speed, nearby stations, and wake-up geofences. You can delete all local data anytime.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is RailTrack an official Indian Railways, CRIS, or IRCTC app?</summary>
+            <p>No. RailTrack is an independent, privately developed geospatial and passenger-experience utility. It is not affiliated with Indian Railways, CRIS, IRCTC, or the Ministry of Railways, and it does not sell tickets or process railway payments.</p>
+          </details>
+          <details class="faq-item">
+            <summary>When will the iOS &amp; Apple Watch version launch?</summary>
+            <p>The native iOS, Dynamic Island, and Apple Watch build is already running on device and preparing for App Store release. Android users can install RailTrack right now from Google Play.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ Download CTA with Real QR Code + Pitch PDF ═══ -->
     <section class="cta-board">
       <div class="container">
         <div class="cta-box">
           <div>
             <div class="eyebrow">Cross-Platform Release &middot; v1.0.0</div>
             <h2>Ready for your next train.</h2>
-            <p>Download RailTrack on Android via Google Play. Native iPhone &amp; Apple Watch release with Dynamic Island is coming soon.</p>
+            <p>Scan the QR code on desktop or tap Google Play on Android. Native iPhone &amp; Apple Watch with Dynamic Island is coming soon.</p>
           </div>
-          <div class="store-buttons">
-            <a class="btn btn-orange" href="https://play.google.com/store/apps/details?id=com.railtrack.app.railtrack" target="_blank" rel="noopener">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M3.6 2.3a1.6 1.6 0 0 0-.6 1.3v16.8c0 .5.2 1 .6 1.3l.1.1 9.4-9.4v-.2L3.7 2.2l-.1.1zm12.5 12.6-3-3v-.2l3-3 .1.1 3.6 2.1c1 .6 1 1.6 0 2.2l-3.6 2-.1-.2zm-3.1-3-9.3 9.4c.4.4 1.1.5 1.8.1l10.6-6-3.1-3.5zm0-.2 3.1-3.1-10.6-6c-.7-.4-1.4-.3-1.8.1l9.3 9z"/>
-              </svg>
-              Google Play
-            </a>
-            <span class="btn btn-ios-dark" aria-label="iOS App Store Coming Soon">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M16.4 12.8c0-2.1 1.7-3.1 1.8-3.2-1-1.5-2.5-1.7-3.1-1.7-1.3-.1-2.5.8-3.2.8-.7 0-1.7-.8-2.9-.7-1.5 0-2.8.9-3.6 2.2-1.5 2.7-.4 6.6 1.1 8.8.7 1.1 1.6 2.2 2.8 2.2 1.1 0 1.5-.7 2.9-.7 1.3 0 1.7.7 2.9.7 1.2 0 1.9-1.1 2.7-2.2.8-1.2 1.2-2.4 1.2-2.5 0-.1-2.6-1-2.6-3.7zM14.2 6.5c.6-.7 1-1.8.9-2.8-.9 0-2 .6-2.6 1.3-.6.7-1.1 1.7-.9 2.7 1 .1 2-.5 2.6-1.2z"/>
-              </svg>
-              iOS &amp; Watch
-              <span class="soon-dot">Coming Soon</span>
-            </span>
+          <div class="cta-right">
+            <div class="cta-buttons-col">
+              <a class="btn btn-orange" href="https://play.google.com/store/apps/details?id=com.railtrack.app.railtrack" target="_blank" rel="noopener">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M3.6 2.3a1.6 1.6 0 0 0-.6 1.3v16.8c0 .5.2 1 .6 1.3l.1.1 9.4-9.4v-.2L3.7 2.2l-.1.1zm12.5 12.6-3-3v-.2l3-3 .1.1 3.6 2.1c1 .6 1 1.6 0 2.2l-3.6 2-.1-.2zm-3.1-3-9.3 9.4c.4.4 1.1.5 1.8.1l10.6-6-3.1-3.5zm0-.2 3.1-3.1-10.6-6c-.7-.4-1.4-.3-1.8.1l9.3 9z"/>
+                </svg>
+                Google Play
+              </a>
+              <span class="btn btn-ios-dark" aria-label="iOS App Store Coming Soon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M16.4 12.8c0-2.1 1.7-3.1 1.8-3.2-1-1.5-2.5-1.7-3.1-1.7-1.3-.1-2.5.8-3.2.8-.7 0-1.7-.8-2.9-.7-1.5 0-2.8.9-3.6 2.2-1.5 2.7-.4 6.6 1.1 8.8.7 1.1 1.6 2.2 2.8 2.2 1.1 0 1.5-.7 2.9-.7 1.3 0 1.7.7 2.9.7 1.2 0 1.9-1.1 2.7-2.2.8-1.2 1.2-2.4 1.2-2.5 0-.1-2.6-1-2.6-3.7zM14.2 6.5c.6-.7 1-1.8.9-2.8-.9 0-2 .6-2.6 1.3-.6.7-1.1 1.7-.9 2.7 1 .1 2-.5 2.6-1.2z"/>
+                </svg>
+                iOS &amp; Watch <span class="soon-dot">Soon</span>
+              </span>
+              <a class="btn btn-pdf-dark" href="assets/RailTrack_Railways_CRIS_Pitch.pdf" target="_blank" rel="noopener">
+                &#8595; Download Pitch PDF
+              </a>
+            </div>
+
+            <div class="qr-card">
+              <img src="store-assets/play-qr.png" alt="Scan QR code to open RailTrack on Google Play" />
+              <span>Scan to Install</span>
+            </div>
           </div>
         </div>
       </div>
@@ -324,6 +416,7 @@
         <footer class="site-footer">
           <span>&copy; 2026 RailTrack &middot; Aniket Mishra &middot; v1.0.0</span>
           <div style="display:flex;gap:18px;flex-wrap:wrap;">
+            <a href="assets/RailTrack_Railways_CRIS_Pitch.pdf" target="_blank" rel="noopener">Pitch PDF</a>
             <a href="privacy.html">Privacy</a>
             <a href="terms.html">Terms</a>
             <a href="delete-data.html">Delete Data</a>
@@ -345,6 +438,50 @@
 
   <script>
     (function () {
+      // Theme Toggle (Light / Dark)
+      var root = document.documentElement;
+      var tBtn = document.getElementById('themeToggle');
+      function applyTheme(mode) {
+        if (mode === 'dark') {
+          root.setAttribute('data-theme', 'dark');
+          tBtn.innerHTML = '&#9728;';
+        } else {
+          root.removeAttribute('data-theme');
+          tBtn.innerHTML = '&#9790;';
+        }
+        try { localStorage.setItem('rt_site_theme', mode); } catch (_) {}
+      }
+      try {
+        var saved = localStorage.getItem('rt_site_theme');
+        if (saved === 'dark') applyTheme('dark');
+      } catch (_) {}
+      tBtn.addEventListener('click', function () {
+        applyTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+      });
+
+      // Interactive 13-Language Live Preview
+      var heroTag = document.getElementById('heroTagline');
+      var previewText = document.getElementById('langPreviewText');
+      var previewMeta = document.getElementById('langPreviewMeta');
+      document.querySelectorAll('.lang-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('.lang-btn').forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          var code = btn.getAttribute('data-code');
+          var name = btn.getAttribute('data-name');
+          var dir = btn.getAttribute('data-dir') || 'ltr';
+          var phrase = btn.getAttribute('data-phrase');
+          previewText.textContent = phrase;
+          previewText.setAttribute('dir', dir);
+          previewMeta.textContent = name + ' · ' + code;
+          heroTag.textContent = phrase;
+          heroTag.setAttribute('dir', dir);
+          if (code === 'EN') heroTag.classList.remove('indic');
+          else heroTag.classList.add('indic');
+        });
+      });
+
+      // Lightbox with Keyboard Arrows
       var slides = [
         { src: 'store-assets/raw/home.png?v=1', cap: '01 · Live Dashboard' },
         { src: 'store-assets/raw/map.png?v=1', cap: '02 · Track & Live Map' },
